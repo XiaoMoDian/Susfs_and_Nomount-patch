@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:25:36Z",
+  "generated_at": "2026-12-18T20:25:27Z",
   "susfs": {
     "project": "simonpunk/susfs4ksu",
     "source": "https://gitlab.com/simonpunk/susfs4ksu",
@@ -452,13 +452,13 @@
   "nomount": {
     "repo": "maxsteeel/nomount",
     "source": "https://github.com/maxsteeel/nomount",
-    "tag": "v2.3.1",
-    "commit": "dcd77d03e9912f397a586d7da81694d1628f170e",
+    "tag": "v2.4.0",
+    "commit": "950d2ca6193d26fcd460e39397c31758e04d06ae",
     "patch": {
-      "path": "nomount/nomount-v2.3.1.patch",
-      "sha256": "5bba18a68ec0ac8de4f0020f87756af0f1b71ebf8b99f94200b2090a488e59bd",
-      "bytes": 109039,
-      "tag": "v2.3.1",
+      "path": "nomount/nomount-v2.4.0.patch",
+      "sha256": "3643dbc710da2e9593e93ec882a5d93a17d7214ede82da25d594833377abcda4",
+      "bytes": 126174,
+      "tag": "v2.4.0",
       "files": [
         "fs/nomount/Kconfig",
         "fs/nomount/Makefile",
