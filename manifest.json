@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:46:04Z",
+  "generated_at": "2027-01-01T22:02:00Z",
   "susfs": {
     "project": "simonpunk/susfs4ksu",
     "source": "https://gitlab.com/simonpunk/susfs4ksu",
@@ -7,8 +7,8 @@
     "patches": [
       {
         "path": "4.9/kernel-4.9.patch",
-        "sha256": "49437d6f713610b879ee327c0894dfa88808798a7312d7011ff749dd04ca965d",
-        "bytes": 208311,
+        "sha256": "4d1b051e3057eff20bb956831775af2efbbab476630d48f8c0c8e54f03456005",
+        "bytes": 208524,
         "series": "4.9",
         "branch": "kernel-4.9",
         "upstream_patch": "kernel_patches/susfs_patch_to_4.9.patch",
@@ -44,8 +44,8 @@
       },
       {
         "path": "4.14/kernel-4.14.patch",
-        "sha256": "f14378de7e4f1b16b24b9900bf0d638615a7af621d0b2828b3b69cd15d0405ef",
-        "bytes": 205069,
+        "sha256": "200571ad3dc81534442c970160c35ae229e3835d97b1c0679f38b3dba788ee9d",
+        "bytes": 205282,
         "series": "4.14",
         "branch": "kernel-4.14",
         "upstream_patch": "kernel_patches/susfs_patch_to_4.14.patch",
@@ -80,8 +80,8 @@
       },
       {
         "path": "4.19/kernel-4.19.patch",
-        "sha256": "341ff4051c895475e58c7997c703ec9aad3ac6176b2ca43e8055fe0d50df82f4",
-        "bytes": 202809,
+        "sha256": "a1055e2b4350b425c497ee4349eeaf44edaf23031ea377227cb59f58638a6817",
+        "bytes": 203022,
         "series": "4.19",
         "branch": "kernel-4.19",
         "upstream_patch": "kernel_patches/susfs_patch_to_4.19.patch",
@@ -116,8 +116,8 @@
       },
       {
         "path": "5.4/kernel-5.4.patch",
-        "sha256": "289b4e1fd40886e12d0e712cc7c0d40bf53f90f83e617eddcc903e979c05c682",
-        "bytes": 203406,
+        "sha256": "bc49562125b49ee0eaee848c8a6f9cf11d22c6092c97a1709cfd32e6cacbd816",
+        "bytes": 203619,
         "series": "5.4",
         "branch": "kernel-5.4",
         "upstream_patch": "kernel_patches/susfs_patch_to_5.4.patch",
